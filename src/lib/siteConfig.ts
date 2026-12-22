@@ -100,7 +100,7 @@ export const defaultConfig: SiteConfig = {
     address: "Route Côtière Sidi Bouzid, Moulay Abdellah, El-Jadida, Maroc",
     phone: "+212523348888",
     email: "acceuil@nearmehotel.site",
-    whatsapp: "",
+    whatsapp: "212523348888",
     logoUrl: "/assets/images/app_logo.png",
     primaryColor: "#0A1628",
     accentColor: "#C9A84C",
@@ -190,6 +190,7 @@ export function getSiteConfig(): SiteConfig {
       const company = { ...defaultConfig.company, ...parsed.company };
       company.phone ||= defaultConfig.company.phone;
       company.email ||= defaultConfig.company.email;
+      company.whatsapp ||= defaultConfig.company.whatsapp;
       return { ...defaultConfig, ...parsed, company };
     }
   } catch {

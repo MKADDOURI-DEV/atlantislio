@@ -28,6 +28,15 @@ export default function ContactPageContent() {
     const messages = JSON.parse(localStorage.getItem("atlantislio_messages") || "[]");
     messages.push({ ...form, date: new Date().toISOString(), type: "contact" });
     localStorage.setItem("atlantislio_messages", JSON.stringify(messages));
+    const text = [
+      "Nouveau message - site ATLANTIS LIO",
+      `Nom : ${form.name}`,
+      `Email : ${form.email}`,
+      form.phone && `Téléphone : ${form.phone}`,
+      `Sujet : ${form.subject}`,
+      `Message : ${form.message}`,
+    ].filter(Boolean).join("\n");
+    window.open(`https://wa.me/212523348888?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
     setSubmitted(true);
     setForm({ name: "", email: "", phone: "", subject: "", message: "" });
   };
