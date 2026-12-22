@@ -33,9 +33,8 @@ export default function BookingBar() {
     e.preventDefault();
     const params = new URLSearchParams({ checkin, checkout, adults, children });
     ages.forEach((a, i) => params.set(`child${i + 1}_age`, a));
-    // Paramètres placés avant le hash (#) du moteur Nozoul
-    const [base, hash] = BOOKING_URL.split("#");
-    window.open(`${base}?${params.toString()}#${hash}`, "_blank", "noopener,noreferrer");
+    // Paramètres placés après la route (#) du moteur Nozoul (à confirmer)
+    window.open(`${BOOKING_URL}?${params.toString()}`, "_blank", "noopener,noreferrer");
   };
 
   return (
