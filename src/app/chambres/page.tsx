@@ -5,9 +5,9 @@ import FloatingButtons from "@/components/FloatingButtons";
 import RoomsPageContent from "@/app/chambres/components/RoomsPageContent";
 
 export const metadata = {
-  title: "Chambres — ATLANTIS LIO, Maison d'Hôtes El-Jadida",
+  title: "Chambres — ATLANTIS LIO, Hôtel El-Jadida",
   description:
-    "Chambres Single et Double face à l'océan Atlantique à ATLANTIS LIO, maison d'hôtes à Moulay Abdellah, El-Jadida. Réservez en ligne.",
+    "Chambres Single et Double face à l'océan Atlantique à ATLANTIS LIO, hôtel à Moulay Abdellah, El-Jadida. Réservez en ligne.",
 };
 
 export default function ChambresPage() {

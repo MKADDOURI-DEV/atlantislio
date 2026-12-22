@@ -5,8 +5,8 @@ import FloatingButtons from "@/components/FloatingButtons";
 import ServicesPageContent from "@/app/services/components/ServicesPageContent";
 
 export const metadata = {
-  title: "Services — ATLANTIS LIO, Maison d'Hôtes El-Jadida",
-  description: "Découvrez les services d'ATLANTIS LIO : hébergement, restauration, activités et événements privés dans notre maison d'hôtes à El-Jadida, Maroc.",
+  title: "Services — ATLANTIS LIO, Hôtel El-Jadida",
+  description: "Découvrez les services d'ATLANTIS LIO : hébergement, restauration, activités et événements privés dans notre hôtel à El-Jadida, Maroc.",
 };
 
 export default function ServicesPage() {

@@ -5,8 +5,8 @@ import FloatingButtons from "@/components/FloatingButtons";
 import QuoteRequestContent from "@/app/quote-request/components/QuoteRequestContent";
 
 export const metadata = {
-  title: "Demande de Devis — ATLANTIS LIO, Maison d'Hôtes El-Jadida",
-  description: "Demandez un devis personnalisé pour votre séjour à ATLANTIS LIO, maison d'hôtes à El-Jadida, Maroc. Réponse rapide garantie.",
+  title: "Demande de Devis — ATLANTIS LIO, Hôtel El-Jadida",
+  description: "Demandez un devis personnalisé pour votre séjour à ATLANTIS LIO, hôtel à El-Jadida, Maroc. Réponse rapide garantie.",
 };
 
 export default function QuoteRequestPage() {

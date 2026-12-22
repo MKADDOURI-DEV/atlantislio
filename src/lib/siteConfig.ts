@@ -87,16 +87,16 @@ export const defaultConfig: SiteConfig = {
   company: {
     name: "ATLANTIS LIO",
     tagline: {
-      fr: "Votre Maison d'Hôtes à El-Jadida",
-      en: "Your Guesthouse in El-Jadida",
-      ar: "بيت ضيافتكم في الجديدة"
+      fr: "Votre Hôtel à El-Jadida",
+      en: "Your Hotel in El-Jadida",
+      ar: "فندقكم في الجديدة"
     },
     description: {
-      fr: "ATLANTIS LIO est une maison d'hôtes de charme située sur la Route Côtière de Sidi Bouzid, à Moulay Abdellah, El-Jadida. Fondée en avril 2021, elle offre une expérience authentique alliant confort moderne et hospitalité marocaine traditionnelle face à l'Atlantique.",
-      en: "ATLANTIS LIO is a charming guesthouse located on the Coastal Route of Sidi Bouzid, in Moulay Abdellah, El-Jadida. Founded in April 2021, it offers an authentic experience combining modern comfort and traditional Moroccan hospitality facing the Atlantic.",
-      ar: "أتلانتيس ليو هو بيت ضيافة ساحر يقع على الطريق الساحلية لسيدي بوزيد، في مولاي عبد الله، الجديدة. تأسس في أبريل 2021، ويقدم تجربة أصيلة تجمع بين الراحة الحديثة والضيافة المغربية التقليدية أمام المحيط الأطلسي."
+      fr: "ATLANTIS LIO est un hôtel de charme situé sur la Route Côtière de Sidi Bouzid, à Moulay Abdellah, El-Jadida. Fondé en avril 2021, il offre une expérience authentique alliant confort moderne et hospitalité marocaine traditionnelle face à l'Atlantique.",
+      en: "ATLANTIS LIO is a charming hotel located on the Coastal Route of Sidi Bouzid, in Moulay Abdellah, El-Jadida. Founded in April 2021, it offers an authentic experience combining modern comfort and traditional Moroccan hospitality facing the Atlantic.",
+      ar: "أتلانتيس ليو هو فندق ساحر يقع على الطريق الساحلية لسيدي بوزيد، في مولاي عبد الله، الجديدة. تأسس في أبريل 2021، ويقدم تجربة أصيلة تجمع بين الراحة الحديثة والضيافة المغربية التقليدية أمام المحيط الأطلسي."
     },
-    activity: "Maison d'hôtes / Riad",
+    activity: "Hôtel",
     address: "Route Côtière Sidi Bouzid, Moulay Abdellah, El-Jadida, Maroc",
     phone: "+212662422955",
     email: "acceuil@nearmehotel.site",
@@ -125,9 +125,9 @@ export const defaultConfig: SiteConfig = {
     ice: "[À configurer]"
   },
   seo: {
-    title: "ATLANTIS LIO — Maison d'Hôtes à El-Jadida, Maroc",
-    description: "Maison d'hôtes de charme à El-Jadida, sur la Route Côtière de Sidi Bouzid. Découvrez une hospitalité marocaine authentique face à l'Atlantique.",
-    keywords: "maison hotes El-Jadida, riad El-Jadida, guesthouse Maroc, Sidi Bouzid, hébergement côtier Maroc",
+    title: "ATLANTIS LIO — Hôtel à El-Jadida, Maroc",
+    description: "Hôtel de charme à El-Jadida, sur la Route Côtière de Sidi Bouzid. Découvrez une hospitalité marocaine authentique face à l'Atlantique.",
+    keywords: "hotel El-Jadida, hotel Sidi Bouzid, hotel Maroc, Sidi Bouzid, hébergement côtier Maroc",
     ogImage: "/assets/images/app_logo.png"
   },
   activities: [],

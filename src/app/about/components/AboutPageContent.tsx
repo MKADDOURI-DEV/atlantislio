@@ -16,7 +16,7 @@ export default function AboutPageContent() {
   { icon: "MapPinIcon" as const, label: "Adresse", value: "Route Côtière Sidi Bouzid, El-Jadida" },
   { icon: "BuildingOfficeIcon" as const, label: "Forme juridique", value: "SARL AU" },
   { icon: "BanknotesIcon" as const, label: "Capital social", value: "100 000 MAD" },
-  { icon: "HomeModernIcon" as const, label: "Activité", value: "Maison d\'hôtes / Riad" }];
+  { icon: "HomeModernIcon" as const, label: "Activité", value: "Hôtel" }];
 
 
   const values = [

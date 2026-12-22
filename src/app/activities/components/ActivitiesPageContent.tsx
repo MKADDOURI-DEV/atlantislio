@@ -36,7 +36,7 @@ const defaultActivities = [
   image: "https://img.rocket.new/generatedImages/rocket_gen_img_4bc908c92-1790162452079.png",
   alt: "Salon marocain traditionnel, coussins colorés, fontaine intérieure, lumière tamisée dorée, atmosphère sereine",
   titleFr: "Détente & Bien-être",
-  descFr: "Profitez des espaces de relaxation de la maison d\'hôtes. Moments de tranquillité dans un cadre authentique face à l\'Atlantique.",
+  descFr: "Profitez des espaces de relaxation de l\'hôtel. Moments de tranquillité dans un cadre authentique face à l\'Atlantique.",
   advantages: ["Terrasse avec vue mer", "Espaces de relaxation", "Ambiance apaisante", "Sérénité garantie"]
 }];
 

@@ -25,12 +25,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
-  title: "ATLANTIS LIO — Maison d'Hôtes à El-Jadida, Maroc",
-  description: "Maison d'hôtes de charme à El-Jadida sur la Route Côtière de Sidi Bouzid. Hospitalité marocaine authentique face à l'Atlantique depuis 2021.",
-  keywords: "maison hotes El-Jadida, riad El-Jadida, guesthouse Maroc, Sidi Bouzid, hébergement côtier Maroc",
+  title: "ATLANTIS LIO — Hôtel à El-Jadida, Maroc",
+  description: "Hôtel de charme à El-Jadida sur la Route Côtière de Sidi Bouzid. Hospitalité marocaine authentique face à l'Atlantique depuis 2021.",
+  keywords: "hotel El-Jadida, hotel Sidi Bouzid, hotel Maroc, Sidi Bouzid, hébergement côtier Maroc",
   openGraph: {
-    title: "ATLANTIS LIO — Maison d'Hôtes à El-Jadida",
-    description: "Maison d'hôtes de charme à El-Jadida, Maroc. Hospitalité authentique face à l'Atlantique.",
+    title: "ATLANTIS LIO — Hôtel à El-Jadida",
+    description: "Hôtel de charme à El-Jadida, Maroc. Hospitalité authentique face à l'Atlantique.",
     images: [{ url: "/assets/images/app_logo.png" }],
     type: "website",
   },

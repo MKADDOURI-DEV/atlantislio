@@ -77,7 +77,7 @@ export default function HeroSection() {
         <div className="hero-stats">
           <div className="hero-stat-card">
             <Icon name="CalendarDaysIcon" size={20} className="text-accent mb-2" />
-            <span className="hero-stat-label">Fondée en</span>
+            <span className="hero-stat-label">Fondé en</span>
             <span className="hero-stat-value">2021</span>
           </div>
           <div className="hero-stat-card">
@@ -88,7 +88,7 @@ export default function HeroSection() {
           <div className="hero-stat-card">
             <Icon name="HomeModernIcon" size={20} className="text-accent mb-2" />
             <span className="hero-stat-label">Type</span>
-            <span className="hero-stat-value">Riad</span>
+            <span className="hero-stat-value">Hôtel</span>
           </div>
         </div>
       </div>

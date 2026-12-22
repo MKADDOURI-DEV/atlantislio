@@ -20,8 +20,8 @@ export const translations = {
     },
     about: {
       title: "À propos d\'ATLANTIS LIO",
-      subtitle: "Une maison d\'hôtes d\'exception",
-      founded: "Fondée en",
+      subtitle: "Un hôtel d\'exception",
+      founded: "Fondé en",
       location: "Localisation",
       legalForm: "Forme juridique",
       owner: "Propriétaire",
@@ -93,7 +93,7 @@ export const translations = {
       note: "Votre demande est sauvegardée localement. L'administrateur sera notifié lors de sa prochaine connexion.",
     },
     footer: {
-      tagline: "Maison d'Hôtes à El-Jadida, Maroc",
+      tagline: "Hôtel à El-Jadida, Maroc",
       quickLinks: "Liens rapides",
       legalLinks: "Informations légales",
       mentions: "Mentions légales",
@@ -129,7 +129,7 @@ export const translations = {
     },
     about: {
       title: "About ATLANTIS LIO",
-      subtitle: "An exceptional guesthouse",
+      subtitle: "An exceptional hotel",
       founded: "Founded in",
       location: "Location",
       legalForm: "Legal form",
@@ -202,7 +202,7 @@ export const translations = {
       note: "Your request is saved locally. The administrator will be notified on their next login.",
     },
     footer: {
-      tagline: "Guesthouse in El-Jadida, Morocco",
+      tagline: "Hotel in El-Jadida, Morocco",
       quickLinks: "Quick links",
       legalLinks: "Legal information",
       mentions: "Legal notice",
@@ -238,7 +238,7 @@ export const translations = {
     },
     about: {
       title: "عن أتلانتيس ليو",
-      subtitle: "بيت ضيافة استثنائي",
+      subtitle: "فندق استثنائي",
       founded: "تأسست في",
       location: "الموقع",
       legalForm: "الشكل القانوني",
@@ -311,7 +311,7 @@ export const translations = {
       note: "تم حفظ طلبك محلياً. سيتم إخطار المسؤول عند تسجيل دخوله التالي.",
     },
     footer: {
-      tagline: "بيت ضيافة في الجديدة، المغرب",
+      tagline: "فندق في الجديدة، المغرب",
       quickLinks: "روابط سريعة",
       legalLinks: "معلومات قانونية",
       mentions: "الإشعارات القانونية",

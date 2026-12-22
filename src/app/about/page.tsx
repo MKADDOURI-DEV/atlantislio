@@ -5,8 +5,8 @@ import FloatingButtons from "@/components/FloatingButtons";
 import AboutPageContent from "@/app/about/components/AboutPageContent";
 
 export const metadata = {
-  title: "À propos — ATLANTIS LIO, Maison d'Hôtes El-Jadida",
-  description: "Découvrez l'histoire d'ATLANTIS LIO, maison d'hôtes fondée en 2021 à El-Jadida. Notre vision, nos valeurs, notre engagement.",
+  title: "À propos — ATLANTIS LIO, Hôtel El-Jadida",
+  description: "Découvrez l'histoire d'ATLANTIS LIO, hôtel fondé en 2021 à El-Jadida. Notre vision, nos valeurs, notre engagement.",
 };
 
 export default function AboutPage() {

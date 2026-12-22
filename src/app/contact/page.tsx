@@ -5,8 +5,8 @@ import FloatingButtons from "@/components/FloatingButtons";
 import ContactPageContent from "@/app/contact/components/ContactPageContent";
 
 export const metadata = {
-  title: "Contact — ATLANTIS LIO, Maison d'Hôtes El-Jadida",
-  description: "Contactez ATLANTIS LIO, maison d'hôtes à El-Jadida. Adresse: Route Côtière Sidi Bouzid, Moulay Abdellah, El-Jadida, Maroc.",
+  title: "Contact — ATLANTIS LIO, Hôtel El-Jadida",
+  description: "Contactez ATLANTIS LIO, hôtel à El-Jadida. Adresse: Route Côtière Sidi Bouzid, Moulay Abdellah, El-Jadida, Maroc.",
 };
 
 export default function ContactPage() {
