@@ -98,8 +98,8 @@ export const defaultConfig: SiteConfig = {
     },
     activity: "Maison d'hôtes / Riad",
     address: "Route Côtière Sidi Bouzid, Moulay Abdellah, El-Jadida, Maroc",
-    phone: "",
-    email: "",
+    phone: "+212523348888",
+    email: "acceuil@nearmehotel.site",
     whatsapp: "",
     logoUrl: "/assets/images/app_logo.png",
     primaryColor: "#0A1628",
@@ -187,7 +187,10 @@ export function getSiteConfig(): SiteConfig {
     const stored = localStorage.getItem(CONFIG_KEY);
     if (stored) {
       const parsed = JSON.parse(stored);
-      return { ...defaultConfig, ...parsed };
+      const company = { ...defaultConfig.company, ...parsed.company };
+      company.phone ||= defaultConfig.company.phone;
+      company.email ||= defaultConfig.company.email;
+      return { ...defaultConfig, ...parsed, company };
     }
   } catch {
 
