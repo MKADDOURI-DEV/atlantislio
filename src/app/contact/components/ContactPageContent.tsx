@@ -36,7 +36,7 @@ export default function ContactPageContent() {
       `Sujet : ${form.subject}`,
       `Message : ${form.message}`,
     ].filter(Boolean).join("\n");
-    window.open(`https://wa.me/212523348888?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    window.open(`https://wa.me/212662422955?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
     setSubmitted(true);
     setForm({ name: "", email: "", phone: "", subject: "", message: "" });
   };
